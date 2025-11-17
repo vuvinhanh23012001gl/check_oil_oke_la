@@ -1,0 +1,81 @@
+{
+    "SP01": {
+        "type_id": "SP01",
+        "type_name": "STM32-F103C8T6",
+        "description": " Description deafaut ",
+        "len": 6,
+        "xyz": [
+            110,
+            75,
+            12
+        ],
+        "path_img_product": "static/Product_Photo/IMG_SP01.png",
+        "path_img_master": "static/Master_Photo/Master_SP01",
+        "point_check": [
+            {
+                "x": 36,
+                "y": 42,
+                "z": 3,
+                "brightness": 90
+            },
+            {
+                "x": 38,
+                "y": 53,
+                "z": 3,
+                "brightness": 90
+            },
+            {
+                "x": 50,
+                "y": 53,
+                "z": 5,
+                "brightness": 90
+            },
+            {
+                "x": 50,
+                "y": 50,
+                "z": 11,
+                "brightness": 90
+            },
+            {
+                "x": 61,
+                "y": 52,
+                "z": 6,
+                "brightness": 90
+            },
+            {
+                "x": 35,
+                "y": 42,
+                "z": 3,
+                "brightness": 80
+            }
+        ]
+    },
+    "SP02": {
+        "type_id": "SP02",
+        "type_name": "KIEM HINH DAU XYZ",
+        "description": " Description deafaut ",
+        "len": 0,
+        "xyz": [
+            110,
+            75,
+            12
+        ],
+        "path_img_product": "static/Product_Photo/IMG_SP02.png",
+        "path_img_master": "static/Master_Photo/Master_SP02",
+        "point_check": []
+    },
+    "SP07": {
+        "type_id": "SP07",
+        "type_name": "STM32-F103C8T6",
+        "description": "12-06-2001 Sản phẩm thứ 100",
+        "len": 0,
+        "xyz": [
+            11,
+            11,
+            11
+        ],
+        "path_img_product": "static/Product_Photo/IMG_SP07.png",
+        "path_img_master": "static/Master_Photo/Master_SP07",
+        "point_check": []
+    }
+}

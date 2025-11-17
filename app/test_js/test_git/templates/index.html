@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>STM32 Monitor</title>
+    <script>
+        function loadStatus() {
+            fetch("/api/status")
+            .then(res => res.json())
+            .then(data => {
+                for (const key in data) {
+                    document.getElementById(key).innerText = data[key] ? "TRUE" : "FALSE";
+                }
+            });
+        }
+
+        function toggleState(name) {
+            let current = document.getElementById(name).innerText === "TRUE";
+            let newValue = !current;
+
+            fetch("/api/toggle", {
+                method: "POST",
+                headers: {"Content-Type": "application/json"},
+                body: JSON.stringify({name: name, value: newValue})
+            });
+        }
+
+        setInterval(loadStatus, 1000);
+    </script>
+</head>
+
+<body style="font-family: Arial; padding: 20px;">
+    <h2>STM32 Input & Sensor Dashboard</h2>
+    
+    <table border="1" cellpadding="8">
+        <tr><th>Tên</th> <th>Giá trị</th> <th>Thay đổi</th></tr>
+
+        <tr>
+            <td>btn_inp_start</td>
+            <td id="btn_inp_start">0</td>
+            <td><button onclick="toggleState('btn_inp_start')">Toggle</button></td>
+        </tr>
+
+        <tr>
+            <td>btn_inp_reset</td>
+            <td id="btn_inp_reset">0</td>
+            <td><button onclick="toggleState('btn_inp_reset')">Toggle</button></td>
+        </tr>
+
+        <tr>
+            <td>btn_inp_stop</td>
+            <td id="btn_inp_stop">0</td>
+            <td><button onclick="toggleState('btn_inp_stop')">Toggle</button></td>
+        </tr>
+
+        <tr>
+            <td>sensor_safety</td>
+            <td id="sensor_safety">0</td>
+            <td><button onclick="toggleState('sensor_safety')">Toggle</button></td>
+        </tr>
+
+        <tr>
+            <td>sensor_left_distance</td>
+            <td id="sensor_left_distance">0</td>
+            <td><button onclick="toggleState('sensor_left_distance')">Toggle</button></td>
+        </tr>
+
+        <tr>
+            <td>sensor_right_distance</td>
+            <td id="sensor_right_distance">0</td>
+            <td><button onclick="toggleState('sensor_right_distance')">Toggle</button></td>
+        </tr>
+    </table>
+
+    <script>loadStatus();</script>
+</body>
+</html>
