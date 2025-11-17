@@ -223,13 +223,13 @@ class Proces_Shape_Master():
                     if str(index) in arr_key:
                         self.list_regulations[ID].pop(str(index), None)
                         arr_key_new = list(self.list_regulations[ID].keys())
-                        print("Sau khi xóa danh sách ảnh là:",arr_key_new)
+                        debug_print("Sau khi xóa danh sách ảnh là:",arr_key_new)
                         if arr_key_new:
                             name_key_arr_new = [str(i) for i in range(len(arr_key)-1)]
-                            # print("Danh sách ảnh sau khi cần đổi tên",name_key_arr_new)
+                            # debug_print("Danh sách ảnh sau khi cần đổi tên",name_key_arr_new)
                             for value1, value2 in zip(arr_key_new, name_key_arr_new):
                                 self.list_regulations[ID][value2] = self.list_regulations[ID].pop(value1)
-                            # print("Update sau khi xoa")
+                            # debug_print("Update sau khi xoa")
                             # self.update_data()       
                             self.save_shapes_to_json(ID,self.list_regulations[ID])
                             debug_print("sau",self.get_data_is_id(ID))

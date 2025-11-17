@@ -215,13 +215,13 @@ class Manage_Point_Oil_Detect:
             scale_w = [W_real / w for w in W_pixel]
             scale_h = [H_real / h for h in H_pixel]
             scale_avg = [(sw + sh)/2 for sw, sh in zip(scale_w, scale_h)]
-            print(scale_avg)
+            debug_print(scale_avg)
             arr_scale_avg  = []
             for i, (sw, sh, sa) in enumerate(zip(scale_w, scale_h, scale_avg)):
-                print(f"Z={i}: scale_w={sw:.4f}, scale_h={sh:.4f}, scale_avg={sa:.4f} mm/pixel")
+                debug_print(f"Z={i}: scale_w={sw:.4f}, scale_h={sh:.4f}, scale_avg={sa:.4f} mm/pixel")
                 arr_scale_avg.append(f"{sa:.8f}")
             arr_int = [(float(x)) for x in arr_scale_avg]
-            print(arr_int)
+            debug_print(arr_int)
 
 
 #==================================Hàm chạy kiểm thử====================================================#                   

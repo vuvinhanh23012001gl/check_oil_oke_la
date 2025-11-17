@@ -1,0 +1,25 @@
+2025-11-17 23:48:29,390 [INFO]:Mở luồng check COM
+2025-11-17 23:48:29,403 [INFO]:Luồng Gửi Log Run
+2025-11-17 23:48:29,432 [INFO]:Luồng Gửi ảnh Data và Result
+2025-11-17 23:48:29,442 [INFO]:Luồng Gửi video Run
+2025-11-17 23:48:29,453 [INFO]:Hệ thống khởi động xong.Hiển thị trang web
+2025-11-17 23:48:30,400 [INFO]:gọi http://127.0.0.1:5000 mở trình duyệt
+2025-11-17 23:48:30,564 [INFO]:Sản phẩm OK :22 NG:1
+2025-11-17 23:48:30,622 [INFO]:Sản phẩm OK :22 NG:1
+2025-11-17 23:48:32,489 [ERROR]:Mất kết nối với cổng Serial luồng main_pc
+2025-11-17 23:48:33,491 [ERROR]:Mất kết nối với cổng Serial luồng main_pc
+2025-11-17 23:48:34,484 [ERROR]:Mất kết nối với cổng Serial luồng main_pc
+2025-11-17 23:48:35,486 [ERROR]:Mất kết nối với cổng Serial luồng main_pc
+2025-11-17 23:48:36,495 [ERROR]:Mất kết nối với cổng Serial luồng main_pc
+2025-11-17 23:48:37,489 [ERROR]:Mất kết nối với cổng Serial luồng main_pc
+2025-11-17 23:48:38,493 [ERROR]:Mất kết nối với cổng Serial luồng main_pc
+2025-11-17 23:48:38,503 [INFO]:Admin đăng nhập
+2025-11-17 23:48:38,514 [INFO]:3 3True đăng nhập thành công
+2025-11-17 23:48:39,487 [ERROR]:Mất kết nối với cổng Serial luồng main_pc
+2025-11-17 23:48:40,494 [ERROR]:Mất kết nối với cổng Serial luồng main_pc
+2025-11-17 23:48:41,496 [ERROR]:Mất kết nối với cổng Serial luồng main_pc
+2025-11-17 23:48:42,490 [ERROR]:Mất kết nối với cổng Serial luồng main_pc
+2025-11-17 23:48:43,493 [ERROR]:Mất kết nối với cổng Serial luồng main_pc
+2025-11-17 23:48:43,751 [INFO]:KTV đã vào configsoftware
+2025-11-17 23:48:44,497 [ERROR]:Mất kết nối với cổng Serial luồng main_pc
+2025-11-17 23:48:45,493 [ERROR]:Mất kết nối với cổng Serial luồng main_pc

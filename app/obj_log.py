@@ -23,7 +23,7 @@ nếu là log in dữ liệu thì:
     safe_put_queue({"type":"software","level":"critical","data":"xin chao ban nhe"})
     safe_put_queue({"type":"software","level":"info","data":"xin chao ban nhe"})
 """
-ENABLE_PRINT = True # Bật Debug print
+ENABLE_PRINT = False # Bật Debug print
 def debug_print(*args, **kwargs):
     """In thông tin debug nếu ENABLE_PRINT được bật."""
     if ENABLE_PRINT:

@@ -1,0 +1,8 @@
+2025-11-17 23:21:39,733 [INFO]:Mở luồng check COM
+2025-11-17 23:21:39,792 [INFO]:Luồng Gửi Log Run
+2025-11-17 23:21:39,803 [INFO]:Luồng Gửi ảnh Data và Result
+2025-11-17 23:21:39,813 [INFO]:Luồng Gửi video Run
+2025-11-17 23:21:39,824 [INFO]:Hệ thống khởi động xong.Hiển thị trang web
+2025-11-17 23:21:40,395 [INFO]:Sản phẩm OK :22 NG:1
+2025-11-17 23:21:40,794 [INFO]:gọi http://127.0.0.1:5000 mở trình duyệt
+2025-11-17 23:21:41,255 [INFO]:Sản phẩm OK :22 NG:1

@@ -39,7 +39,7 @@ class ManagerSerial:
         self.rx_thread.start()
 
         self.show_log = None # Cho phép hiên thị 1 lần log
-        self.handshake_status = None  # trạng thái handshake
+ 
 
         self.mode_device = "normal" 
 
@@ -59,14 +59,6 @@ class ManagerSerial:
         self.tx_thread = threading.Thread(target=self._send_serial,daemon = True, name="SerialSender")
         self.tx_thread.start()
 
-    def set_handshake_status(self, value):
-        """Gán giá trị cho handshake_status"""
-        self.handshake_status = value
-
-    def get_handshake_status(self):
-        """Lấy giá trị handshake_status hiện tại"""
-        return self.handshake_status
-    
     def close_thread_receive_and_send(self):
         # Dừng các luồng
         debug_print("🛑 Đang dừng luồng gửi STM32")

@@ -149,7 +149,7 @@ def stream_logs():
                     if not shared_queue.queue_tx_web_log.empty():
                         common_object.socketio.emit("log_message_judment", {"log_data": f"{shared_queue.queue_tx_web_log.get()}"}, namespace='/log')
             # debug_print(common_value.click_page_html)
-            time.sleep(0.2)
+            time.sleep(0.1)
 
 # socketio connect
 @common_object.socketio.on('connect', namespace='/video')

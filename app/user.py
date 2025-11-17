@@ -181,7 +181,6 @@ class Manage_User():
             common_value.NAME_FOLDER_USER,
             common_value.NAME_FILE_STATIC
         )
-        debug_print(" self.data_use", self.data_use)
         if self.data_use:   
             for user in self.data_use:
                 if (user.get("user_name", "").strip() == account_name.strip() and
@@ -191,6 +190,7 @@ class Manage_User():
                     safe_put_queue({"type":"software","level":"info","data":f"User đăng nhập tên người dùng: {first_name} {last_name} Tài khoản:{user.get("user_name", "").strip()}"})
                     self.current_account = self.get_account_info_by_name(account_name)
                     return True, False
+        safe_put_queue({"type":"software","level":"warning","data":"User đăng nhập {first_name} {last_name} người dùng nhập không đúng !"})
         self.current_account = {}
         return False, False
 

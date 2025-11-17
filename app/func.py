@@ -158,10 +158,10 @@ def run_and_capture(ID, List_point, judget_product, object_shape_master, obj_man
         )
 
         if satus_run_ok:
-            print(f"Điểm {i} chạy thành công → chuyển điểm tiếp theo")
+            debug_print(f"Điểm {i} chạy thành công → chuyển điểm tiếp theo")
             i += 1  # ✔ chuyển sang điểm kế tiếp
         else:
-            print(f"Điểm {i} bị lỗi → chạy lại điểm này...")
+            debug_print(f"Điểm {i} bị lỗi → chạy lại điểm này...")
             time.sleep(0.1)  # tránh spam CPU
             # ❌ không tăng i → tự động chạy lại điểm đó
 

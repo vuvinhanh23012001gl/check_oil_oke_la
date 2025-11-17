@@ -30,7 +30,6 @@ def fuc_main_process():
     while OPEN_TASK_MAIN_PROCESS:
         if common_object.obj_manager_serial.com_is_open:   #ham nay xoa
             while (common_value.the_first_connect == True):
-                common_object.obj_manager_serial.set_handshake_status(False)
                 common_object.obj_manager_serial.send_data("200OK:")
                 common_value.status_check_connect_arm = False
                 if common_object.obj_manager_serial.get_rx_queue_size() > 0:
@@ -38,12 +37,12 @@ def fuc_main_process():
                         debug_print("Data nhận được từ Queue ARM:", data)
                         if("200OK," in data ):
                             if(len(data) <= LIMIT_LEN_MIN_DATA_COM):
-                                print("❌Độ dài dữ liệu gửi về ngắn....PC Gửi lại 200OK") 
+                                debug_print("❌Độ dài dữ liệu gửi về ngắn....PC Gửi lại 200OK") 
                                 continue
                             cut_data = data[LIMIT_LEN_MIN_DATA_COM:].split(",")
                             debug_print("Mảng ",cut_data)
                             if cut_data == data[LIMIT_LEN_MIN_DATA_COM:]:
-                                print("❌Dữ liệu không có dấu phẩy....PC Gửi lại 200OK")
+                                debug_print("❌Dữ liệu không có dấu phẩy....PC Gửi lại 200OK")
                                 continue
                             if (func.is_all_int_strings(cut_data) == False or len(cut_data) != 4):
                                 debug_print("Dữ liệu tọa độ ban đầu không hợp lệ. Vui lòng kiểm tra lại.")
@@ -53,13 +52,13 @@ def fuc_main_process():
                                   common_value.the_first_connect = False
                                   common_object.obj_manager_serial.clear_rx_queue()  
                                   common_object.obj_manager_serial.clear_tx_queue()
+                                  common_value.status_check_connect_arm =  True
+                                  safe_put_queue({"type":"software","level":"info","data":"Kết nối thành công mới STM32 main_pc"})
                                   break
                             else:
                                  common_object.obj_manager_serial.send_data("cmd:0,0,0,0")
                 time.sleep(DELAY_TIME_THE_FIRST_CONNECT_COM)   
             # debug_print("----------------- Bắt đầu điều khiển với ARM -------------------")
-            common_object.obj_manager_serial.set_handshake_status(True)
-            common_value.status_check_connect_arm =  True
             match common_value.click_page_html:
                 case 6:
                     if not shared_queue.queue_rx_web_api.empty():
@@ -74,14 +73,12 @@ def fuc_main_process():
                                 shared_queue.queue_tx_web_log.put(f"\n❌Chạy {data_web_rx} thất bại")    
                 case 1:
                     # debug_print("--- Đang ở trang phán định----")
-                    if( common_object.obj_manager_serial.get_data_from_queue() == "ready"):
+                    if(common_object.obj_manager_serial.get_data_from_queue() == "ready"):
                         common_object.obj_manager_serial.set_is_run_stm32(True) # Xet bien nay dang chay
                         common_object.obj_manager_serial.set_origin_stm32(False)  
                         common_object.obj_manager_serial.set_has_decidedt_stm32(True) 
                         if common_value.status_check_connect_arm  and common_value.status_check_connect_camera :
-                            object_folder.create_choose_master(common_value.NAME_FILE_CHOOSE_MASTER) # tạo file choose_master nếu tạo rồi thì thôi
-                            choose_master_index = object_folder.read_data_from_file(common_value.NAME_FILE_CHOOSE_MASTER) # đọc lại file choose master cũ xem lần trước  người dùng chọn gì
-                            choose_master_index =  choose_master_index.strip()                 
+                            choose_master_index = object_folder.read_data_from_file(common_value.NAME_FILE_CHOOSE_MASTER).strip()  # đọc lại file choose master cũ xem lần trước  người dùng chọn gì            
                             if "0" == choose_master_index:
                                     shared_queue.queue_tx_web_log.put("❌Bạn chưa chọn loại sản phẩm. Cần \"Chọn loại sản phẩm\" trước khi nhấn \"Chạy\"!")
                                     shared_queue.queue_tx_web_log.put("❌Hoặc sản phẩm chưa được tạo. Cần \"Thêm sản phẩm mới\"")
@@ -102,15 +99,14 @@ def fuc_main_process():
                                    shared_queue.queue_tx_web_log.put("\n❌Hiện tại COM chưa kết nối chưa thể chạy")
                              if not common_value.status_check_connect_camera: 
                                    shared_queue.queue_tx_web_log.put("\n❌Hiện tại Camera chưa kết nối chưa thể chạy")
-                             continue
-                                  
-            time.sleep(0.1)
+                             continue                    
+            time.sleep(0.05)
         else:
             common_value.status_check_connect_arm = False
             common_value.the_first_connect = True
-            time.sleep(1)
             debug_print("❌ Không tìm thấy cổng Serial. Vui lòng kiểm tra kết nối.")
-            
+            safe_put_queue({"type":"software","level":"error","data":"Mất kết nối với cổng Serial luồng main_pc"})
+            time.sleep(1)
 main_process = threading.Thread(target=fuc_main_process,name="main_pc",daemon=True)
 main_process.start()     
     

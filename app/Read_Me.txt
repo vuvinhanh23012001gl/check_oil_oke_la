@@ -4,7 +4,7 @@
 **Email:** anh.vu@example.com  
 **License:** MIT  
 **Created:** 2025-06-30 
-code vdk 
+
 C:\Disk D\Embeded\May Tra dau anh lam\CODE OK\Grease_Ver2 (1)\Grease_Ver2\Core\Src\main.c
 #------------------------Mô tả phần mềm----------------------------
 Dự án **Smart Production Checker** là phần mềm quản lý và kiểm tra sản phẩm tự động trong dây chuyền sản xuất.  

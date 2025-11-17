@@ -44,14 +44,12 @@ class Serial_Com:
             self.reconnect_interval = data.get("reconnect_interval",1)
 
     def Init(self):
-
         """Init các thông số của cổng com vào các biến đoc và kiểm tra từ file"""
         data_config = self.read_serial_config()
-        # debug_print(data_config)
         satus_check_data = self.check_enough_data(data_config)
         self.setting_value_com(data_config)
         if satus_check_data:
-            debug_print(" self.port được cài đặt thông số cấu hinh")
+            debug_print(" self.port được cài đặt thông số cấu hình")
             return True
         else:
             debug_print("self.port chưa được cài đặt  thông số ")
@@ -217,8 +215,8 @@ class Serial_Com:
     def check_port(self, name_port: str):
         """Kiểm tra xem cổng có đang được kết nối không"""
         ports = serial.tools.list_ports.comports()
-        print("name_port",name_port)
-        print("arr_ports",ports)
+        debug_print("name_port",name_port)
+        debug_print("arr_ports",ports)
         for port in ports:
             if port.device == name_port:
                 debug_print(f"Tìm thấy cổng: {port.device}")

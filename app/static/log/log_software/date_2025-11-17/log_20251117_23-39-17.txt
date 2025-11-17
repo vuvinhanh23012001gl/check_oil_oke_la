@@ -1,0 +1,54 @@
+2025-11-17 23:39:17,909 [INFO]:Mở luồng check COM
+2025-11-17 23:39:17,930 [INFO]:Luồng Gửi Log Run
+2025-11-17 23:39:17,960 [INFO]:Luồng Gửi ảnh Data và Result
+2025-11-17 23:39:17,971 [INFO]:Luồng Gửi video Run
+2025-11-17 23:39:17,984 [INFO]:Hệ thống khởi động xong.Hiển thị trang web
+2025-11-17 23:39:18,664 [INFO]:Sản phẩm OK :22 NG:1
+2025-11-17 23:39:18,930 [INFO]:gọi http://127.0.0.1:5000 mở trình duyệt
+2025-11-17 23:39:19,142 [INFO]:Sản phẩm OK :22 NG:1
+2025-11-17 23:39:20,898 [ERROR]:Mất kết nối với cổng Serial luồng main_pc
+2025-11-17 23:39:21,894 [ERROR]:Mất kết nối với cổng Serial luồng main_pc
+2025-11-17 23:39:22,900 [ERROR]:Mất kết nối với cổng Serial luồng main_pc
+2025-11-17 23:39:23,897 [ERROR]:Mất kết nối với cổng Serial luồng main_pc
+2025-11-17 23:39:24,900 [ERROR]:Mất kết nối với cổng Serial luồng main_pc
+2025-11-17 23:39:25,398 [INFO]:Admin đăng nhập
+2025-11-17 23:39:25,409 [INFO]:3 3True đăng nhập thành công
+2025-11-17 23:39:25,896 [ERROR]:Mất kết nối với cổng Serial luồng main_pc
+2025-11-17 23:39:26,899 [ERROR]:Mất kết nối với cổng Serial luồng main_pc
+2025-11-17 23:39:27,895 [ERROR]:Mất kết nối với cổng Serial luồng main_pc
+2025-11-17 23:39:28,901 [ERROR]:Mất kết nối với cổng Serial luồng main_pc
+2025-11-17 23:39:29,904 [ERROR]:Mất kết nối với cổng Serial luồng main_pc
+2025-11-17 23:39:30,909 [ERROR]:Mất kết nối với cổng Serial luồng main_pc
+2025-11-17 23:39:31,904 [ERROR]:Mất kết nối với cổng Serial luồng main_pc
+2025-11-17 23:39:32,900 [ERROR]:Mất kết nối với cổng Serial luồng main_pc
+2025-11-17 23:39:33,904 [ERROR]:Mất kết nối với cổng Serial luồng main_pc
+2025-11-17 23:39:34,901 [ERROR]:Mất kết nối với cổng Serial luồng main_pc
+2025-11-17 23:39:35,907 [ERROR]:Mất kết nối với cổng Serial luồng main_pc
+2025-11-17 23:39:36,903 [ERROR]:Mất kết nối với cổng Serial luồng main_pc
+2025-11-17 23:39:37,898 [ERROR]:Mất kết nối với cổng Serial luồng main_pc
+2025-11-17 23:39:38,906 [ERROR]:Mất kết nối với cổng Serial luồng main_pc
+2025-11-17 23:39:39,901 [ERROR]:Mất kết nối với cổng Serial luồng main_pc
+2025-11-17 23:39:40,909 [ERROR]:Mất kết nối với cổng Serial luồng main_pc
+2025-11-17 23:39:41,904 [ERROR]:Mất kết nối với cổng Serial luồng main_pc
+2025-11-17 23:39:42,901 [ERROR]:Mất kết nối với cổng Serial luồng main_pc
+2025-11-17 23:39:43,904 [ERROR]:Mất kết nối với cổng Serial luồng main_pc
+2025-11-17 23:39:44,910 [ERROR]:Mất kết nối với cổng Serial luồng main_pc
+2025-11-17 23:39:45,912 [ERROR]:Mất kết nối với cổng Serial luồng main_pc
+2025-11-17 23:39:46,908 [ERROR]:Mất kết nối với cổng Serial luồng main_pc
+2025-11-17 23:39:47,910 [ERROR]:Mất kết nối với cổng Serial luồng main_pc
+2025-11-17 23:39:48,906 [ERROR]:Mất kết nối với cổng Serial luồng main_pc
+2025-11-17 23:39:49,911 [ERROR]:Mất kết nối với cổng Serial luồng main_pc
+2025-11-17 23:39:50,912 [ERROR]:Mất kết nối với cổng Serial luồng main_pc
+2025-11-17 23:39:51,908 [ERROR]:Mất kết nối với cổng Serial luồng main_pc
+2025-11-17 23:39:52,908 [ERROR]:Mất kết nối với cổng Serial luồng main_pc
+2025-11-17 23:39:53,910 [ERROR]:Mất kết nối với cổng Serial luồng main_pc
+2025-11-17 23:39:54,908 [ERROR]:Mất kết nối với cổng Serial luồng main_pc
+2025-11-17 23:39:55,909 [ERROR]:Mất kết nối với cổng Serial luồng main_pc
+2025-11-17 23:39:56,908 [ERROR]:Mất kết nối với cổng Serial luồng main_pc
+2025-11-17 23:39:57,911 [ERROR]:Mất kết nối với cổng Serial luồng main_pc
+2025-11-17 23:39:58,918 [ERROR]:Mất kết nối với cổng Serial luồng main_pc
+2025-11-17 23:39:59,915 [ERROR]:Mất kết nối với cổng Serial luồng main_pc
+2025-11-17 23:40:00,914 [ERROR]:Mất kết nối với cổng Serial luồng main_pc
+2025-11-17 23:40:01,912 [ERROR]:Mất kết nối với cổng Serial luồng main_pc
+2025-11-17 23:40:02,913 [ERROR]:Mất kết nối với cổng Serial luồng main_pc
+2025-11-17 23:40:03,917 [ERROR]:Mất kết nối với cổng Serial luồng main_pc

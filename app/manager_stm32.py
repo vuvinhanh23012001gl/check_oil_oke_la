@@ -398,12 +398,12 @@ class Manager_STM32:
                 self.set_is_run(False)
                 self.set_status(ModeState.WAIT_ORG)
             else:
-                print("Không nhận đc stop oke")
+                debug_print("Không nhận đc stop oke")
             return 
 
         elif  self.btn_inp_start and self.btn_inp_stop == 1 and self.get_status() == ModeState.WAIT_ORG:
             self.press_start_stop_processing_complete()
-            print("dang ve goccc nhaaaaa")
+            debug_print("dang ve goccc nhaaaaa")
             self.send_log_html("✔️ Đang về gốc .")
             debug_print("hiển thị đang về gốc")
             return
@@ -477,7 +477,6 @@ class Manager_STM32:
                                 self.show_product_ng = True
                             else:
                                 self.handler_product_ng()
-                        time.sleep(0.02)
                         
                     elif  self.sensor_left_distance and  self.sensor_right_distance and  self.sensor_safety and self.get_is_run() and self.get_is_origin() and not self.get_has_decided():
                         time.sleep(0.3)
@@ -529,7 +528,7 @@ class Manager_STM32:
                             self.handler_mode_auto()
                             self.set_status(ModeState.RUN_STEP)
                         else:
-                            print("nhan sai tin hieu mong doi")
+                            debug_print("nhan sai tin hieu mong doi")
                       
 
     def handler_product_ng(self):
@@ -547,13 +546,13 @@ class Manager_STM32:
         """Hàm này xử lý khi nhả stop"""
         self.send_log_html("✔️ Đã nhả nút Stop và nhấn Reset.")
         self.send_log_html("✅ Nhấn Start để về gốc.")
-        # print("Hủy Stop")
+        # debug_print("Hủy Stop")
         self.led_out_red = 0
         self.led_out_blue = 0
         self.led_out_yellow = 0
         self.buzzer_out = 0
         self.led_out_btn_reset = 0
-        # print("Hiệu ứng hủy stop kích hoạt")
+        # debug_print("Hiệu ứng hủy stop kích hoạt")
 
     def handler_wait_auto(self):
         """Hàm này xử lý khi đợi Auto"""

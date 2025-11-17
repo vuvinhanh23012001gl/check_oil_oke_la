@@ -27,7 +27,6 @@ obj_manager_log = Manager_Log(obj_config_software,queue_log)
 
 app = Flask(__name__)
 socketio = SocketIO(app, cors_allowed_origins="*", async_mode="threading")
-
 cam_basler = BaslerCamera(queue_accept_capture,socketio,config_file="Camera_25129678.pfs")
 obj_manager_serial = ManagerSerial(queue_rx_arm=queue_rx_arm,queue_tx_arm=queue_tx_arm)
 manage_product = ProductTypeManager()
